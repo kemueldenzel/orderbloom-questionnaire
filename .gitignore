@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Local editor / tool settings
+.claude/settings.local.json
+
+# Test screenshots and payload dumps
+test/output/
+
+# Should never appear here, but just in case
+node_modules/
